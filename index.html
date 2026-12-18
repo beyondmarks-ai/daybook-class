@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daybook — Offline weekly planner for freelancers</title>
+  <meta name="description" content="Plan client meetings, find time for projects and track invoices with Daybook. Try the interactive weekly planner offline and compare plans.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><span aria-hidden="true"></span>Daybook</div>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <span class="status">Works offline</span>
+  </header>
+  <main>
+    <h1>Your week, <em>in focus.</em></h1>
+    <p>A simple weekly planner for freelancers to map out client work, deadlines, and time for themselves.</p>
+    <a href="#demo">See the demo <span aria-hidden="true">↓</span></a>
+
+    <section id="demo" tabindex="-1" aria-label="Demo week of June 8 to 12, 2026">
+      <div class="binding" aria-hidden="true"></div>
+      <div class="month">
+        <h2>June 2026</h2>
+        <span>Week 24</span>
+      </div>
+      <div class="week">
+        <article>
+          <h3>Mon <b>8</b></h3>
+          <label class="task">
+            <input type="checkbox">
+            <span>Client kickoff<small>9:00 AM</small></span>
+          </label>
+        </article>
+        <article><h3>Tue <b>9</b></h3></article>
+        <article class="today">
+          <h3>Wed <b>10</b></h3>
+          <label class="task">
+            <input type="checkbox">
+            <span>Design review<small>11:30 AM</small></span>
+          </label>
+        </article>
+        <article><h3>Thu <b>11</b></h3></article>
+        <article>
+          <h3>Fri <b>12</b></h3>
+          <label class="task">
+            <input type="checkbox">
+            <span>Send invoices<small>3:00 PM</small></span>
+          </label>
+        </article>
+      </div>
+    </section>
+
+    <section id="features" tabindex="-1" aria-labelledby="features-title">
+      <h2 id="features-title">Features</h2>
+      <div class="uses">
+        <div>
+          <h3>Check meeting times</h3>
+          <p>See when Monday’s client kickoff starts without opening a separate calendar.</p>
+        </div>
+        <div>
+          <h3>Find time for design work</h3>
+          <p>Spot the open Tuesday before Wednesday’s review and use it to finish your mockups.</p>
+        </div>
+        <div>
+          <h3>Track billing</h3>
+          <p>Check off Friday’s invoice task once you’ve sent the last bill.</p>
+        </div>
+      </div>
+      <h3>Plan your week in three steps</h3>
+      <ol>
+        <li>Scan the week for client commitments.</li>
+        <li>Choose an open day for each project.</li>
+        <li>Tick off tasks as you finish them.</li>
+      </ol>
+    </section>
+
+    <section id="pricing" tabindex="-1" aria-labelledby="pricing-title">
+      <h2 id="pricing-title">Pricing</h2>
+      <div class="plans">
+        <div class="plan">
+          <h3>Free</h3>
+          <p><strong>Rs 0</strong> per month</p>
+          <a href="#demo">Try the Free demo</a>
+        </div>
+        <div class="plan featured">
+          <h3>Solo</h3>
+          <p><strong>Rs 299</strong> per month</p>
+          <a href="#demo">Try the Solo demo</a>
+        </div>
+        <div class="plan">
+          <h3>Team</h3>
+          <p><strong>Rs 699</strong> per month</p>
+          <a href="#demo">Try the Team demo</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" tabindex="-1" aria-labelledby="faq-title">
+      <h2 id="faq-title">Frequently asked questions</h2>
+      <details>
+        <summary>Can I use Daybook offline?</summary>
+        <p>Yes. Once you have the page on your device, you can open it and check off tasks without an internet connection.</p>
+      </details>
+      <details>
+        <summary>How do I undo a completed task?</summary>
+        <p>Clear the checkbox beside the task. The line through its name and time will disappear.</p>
+      </details>
+      <details>
+        <summary>Which days are free in the demo week?</summary>
+        <p>Tuesday, June 9 and Thursday, June 11 are open for project work.</p>
+      </details>
+    </section>
+  </main>
+</body>
+</html>

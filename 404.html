@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 — Page not found | Daybook</title>
+  <meta name="description" content="This Daybook page could not be found. Return to the weekly planner and try the demo.">
+  <script>
+    // Nested error URLs need the site root. Local previews use the file's directory.
+    if (location.protocol !== 'file:') {
+      const base = document.createElement('base');
+      base.href = '/daybook-class/';
+      document.head.append(base);
+    }
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><span aria-hidden="true"></span>Daybook</div>
+  </header>
+  <main>
+    <h1>404 — Page <em>not found</em></h1>
+    <p>The page may have moved or the link may be out of date.</p>
+    <a href="index.html">Back to Daybook</a>
+  </main>
+</body>
+</html>
